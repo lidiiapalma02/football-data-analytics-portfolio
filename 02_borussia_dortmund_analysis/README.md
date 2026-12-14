@@ -58,3 +58,13 @@ The analysis focuses on attacking statistics and does not include advanced metri
 The analysis identified Serhou Guirassy as Borussia Dortmund's leading attacking contributor among players with at least 900 minutes played in the 2024/25 Bundesliga season.
 
 This project demonstrates the use of Python for football data cleaning, analysis and visualisation.
+
+## Visualisations
+
+### Top 5 Players by Goal Contributions per 90
+
+![Top 5 Players](dortmund_top5_attacking.png)
+
+### Goals vs Goal Contributions per 90
+
+![Scatter Plot](dortmund_scatter_plot.png)
